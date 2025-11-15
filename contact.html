@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Contacts - Naija5Fest</title>
+    <link rel="icon" href="images/naija5.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .sponsors-container {
+            margin-top: 70px;
+        }
+
+        .sponsors-hero {
+            background-image: url(images/contact.jpg);
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .sponsors-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .value-proposition {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+            
+        }
+
+        .value-card {
+            
+            background-image: url(images/ball.jpg);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: left;
+            transition: var(--transition);
+            
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--white);
+            font-size: 2rem;
+        }
+
+        .packages-section {
+            padding: 80px 0;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .package-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .package-card.featured {
+            border: 3px solid var(--accent-orange);
+        }
+
+        .package-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: var(--accent-orange);
+            color: var(--white);
+            padding: 5px 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .package-header {
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            color: var(--white);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .package-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .package-period {
+            opacity: 0.8;
+        }
+
+        .package-content {
+            padding: 30px;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .package-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .package-features li:last-child {
+            border-bottom: none;
+        }
+
+        .package-features li i {
+            color: var(--primary-green);
+            margin-right: 10px;
+            width: 20px;
+        }
+
+    
+
+        .spon{
+            height: 150px;
+            width: 140px;
+            float: left;
+            border-radius: 5%;
+        }
+        .card-content{
+            margin-left: 40%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+             <div class="nav-logo"> <a href="index.html">
+                <img src="images/Naija5Fest.png" alt="naija5fest logo" width="20%" height="20%"> </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="tournament.html" class="nav-link">Tournament</a>
+                <a href="registration.html" class="nav-link">Register</a>
+                <a href="fanzone.html" class="nav-link">Fan Zone</a>
+                <a href="sponsors.html" class="nav-link active">Sponsors</a>
+                <a href="media.html" class="nav-link">Media</a>
+                 <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="sponsors-container">
+        <!-- Sponsors Hero -->
+        <section class="sponsors-hero">
+            <div class="container">
+                <h1>Coordinators @ Naija5Fest</h1>
+                <p>Join Nigeria's biggest grassroots football celebration</p>
+            </div>
+        </section>
+
+        <!--  Value Proposition -->
+        <section class="value-proposition">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Find your State Coordinator</h2>
+                    <p>For further informations and enquiries</p>
+                </div> 
+
+        
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/23.jpeg" alt="adamawa coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        MUHAMMAD INUWA
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ADAMAWA STATE
+                    </h4> NORTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09079312183</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/19.jpeg" alt="akwa ibom coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        EDIOMO IMOSSAN
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        AKWA IBOM STATE
+                    </h4> SOUTH SOUTH <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08089949588</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                 <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/24.jpeg" alt="anambra coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        NZUBECHUKWU MARTINA ONWEGBUSI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ANAMBRA STATE
+                    </h4> SOUTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07069706311</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/25.jpeg" alt="bauchi coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        BOBBY ODIASE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                       BAUCHI STATE
+                    </h4> NORTH EAST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09015483261</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+        
+    
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/1.jpeg" alt="bayelsa coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        LUCKY APPOLOS
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        BAYELSA STATE
+                    </h4> SOUTH SOUTH<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08163330141</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/20.jpeg" alt="benue coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        JOSEPH AKASE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        BENUE STATE
+                    </h4> NORTH CENTRAL <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08066788195</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/21.jpeg" alt="borno coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        EMMANUEL JOHN MAMZA
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        BORNO STATE
+                    </h4> NORTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07067748383</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/16.jpeg" alt="cross river coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ESTHER PIUS LINUS
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        CROSS RIVER STATE
+                    </h4> SOUTH SOUTH <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07032290618</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/17.jpeg" alt="delta coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        OGHENEMARO OSIOBE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        DELTA STATE
+                    </h4> SOUTH SOUTH<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07060586347</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/6.jpeg" alt="ebonyi coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        OKAFOR OBINNA
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        EBONYI STATE
+                    </h4> SOUTH EAST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09061929867</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/8.jpeg" alt="edo coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        MAVWORO OGHENETEKPEVWE FESTUS
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        EDO STATE
+                    </h4> SOUTH SOUTH<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08038788997</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/18.jpeg" alt="ekiti coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        TEMITOPE OLAMIOTAN FATUROTI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        EKITI STATE
+                    </h4> SOUTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07030785920</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/28.jpeg" alt="enugu coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        CHIKA OBASI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ENUGU STATE
+                    </h4> SOUTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08168699919</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/7.jpeg" alt="fct coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ROBERT ALAGWU
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        FCT
+                    </h4> NORTH CENTRAL <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08037305515</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/14.jpeg" alt="gombe coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        MOHAMMED KABIR ABDULMUMINI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        GOMBE STATE
+                    </h4> NORTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08160684938</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/26.jpeg" alt="imo coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ELEKWACHI OKWUDIRI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        IMO STATE
+                    </h4> SOUTH EAST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07061568585</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/22.jpeg" alt="jigawa coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ABBA IBRAHIM
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        JIGAWA STATE
+                    </h4> NORTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09014629788</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/Kaduna.jpeg" alt="kaduna coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        JONATHAN ADEJOH
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KADUNA STATE
+                    </h4> NORTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08029904439</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/12.jpeg" alt="kano coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        MUHAMMAD YUSUF IBRAHIM
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KANO STATE
+                    </h4> NORTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08031233043</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/15.jpeg" alt="kastina coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ABDULMAJID ISAH
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KATSINA STATE
+                    </h4> NORTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08146440812</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/11.jpeg" alt="kebbi coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        UMAR FARUK MUHAMMAD
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KEBBI STATE
+                    </h4> NORTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09060584506</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/Kogi.jpeg" alt="kogi coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        AMEH OKALA MONDAY
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KOGI STATE
+                    </h4> NORTH CENTRAL <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07036053844 / 08027372397</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/30.jpeg" alt="kwara coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        PEACE TEMIDAYO IBIYEYE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        KWARA STATE
+                    </h4> NORTH CENTRAL<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>09057218736</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/Lagos.jpeg" alt="lagos coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        CHUKWUDI NNOROM 
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        LAGOS STATE
+                    </h4> SOUTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07060544412</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/13.jpeg" alt="nasarawa coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        JOEL MOSES ALI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        NASARAWA STATE
+                    </h4> NORTH CENTRAL<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08131118268</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/10.jpeg" alt="niger coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                       SHEHU SAHAD ABUBAKAR
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        NIGER STATE
+                    </h4> NORTH CENTRAL <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07067930440</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/27.jpeg" alt="ogun coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        RASHEED NURENI
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        OGUN STATE
+                    </h4> SOUTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08059060115</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/5.jpeg" alt="ondo coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        OLAITAN KAYODE RAPHAEL
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ONDO STATE
+                    </h4> SOUTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08168778321</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/29.jpeg" alt="osun coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        OLADOSU SAMSON
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        OSUN STATE
+                    </h4> SOUTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08034276112</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/9.jpeg" alt="oyo coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                       ONATUNDE JOSHAU TOBI 
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        OYO STATE
+                    </h4> SOUTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08105522803 </b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/2.jpeg" alt="plateau coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        FRANCIS ANSELEM AZUBUIKE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        PLATEAU STATE
+                    </h4> NORTH CENTRAL<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08121300391</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/Rivers.jpeg" alt="rivers coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        SUNNY EJEKWU
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        RIVERS STATE
+                    </h4> SOUTH SOUTH <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07032775334</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/Sokoto.jpeg" alt="sokoto coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        IBRAHIM USMAN
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        SOKOTO STATE
+                    </h4> NORTH WEST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08164066482</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/3.jpeg" alt="taraba coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        JOHN YUNUSA
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        TARABA STATE
+                    </h4> NORTH EAST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08036964436 / 08084104206</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/4.jpeg" alt="yobe coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ABUBAKAR BELLO KAFAJE
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        YOBE STATE
+                    </h4> NORTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07031835111</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 <div class="value-card">
+                        <img src="Coordinators Pics/Zamfara.jpeg" alt="zamfara coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        USAMATU BARA'U 
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ZAMFARA STATE
+                    </h4> NORTH WEST <BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>07032878183</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                
+                    
+                </div>
+
+                
+                <div class="value-grid">
+
+                    <div class="value-card">
+                        <img src="Coordinators Pics/Abis State.jpeg" alt="abia coordinator" class="spon">
+                    <div class="card-content">
+                    <h3>
+                        ABIA STATE CORD
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ABIA STATE
+                    </h4> SOUTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b>08063583138</b>
+                    </p>
+                    </div>
+                    
+                    </div>
+
+                 
+                     <div class="value-card">
+                        <!-- <img src="lagos.jpg" alt="lagos coordinator" class="spon"> -->
+                    <div class="card-content">
+                    <!-- <h3>
+                        ABIA STATE CORD
+                    </h3>
+                    <p>
+                        HEAD COORDINATOR
+                    </p>
+                    <h4>
+                        ABIA STATE
+                    </h4> SOUTH EAST<BR></BR>
+                    <p>
+                        PHONE NUMBER: <b> </b>
+                    </p> -->
+                    </div>
+                    
+                    </div>
+                
+                    
+                </div>
+
+
+
+
+
+        </section>
+
+
+        
+
+    <script src="script/script.js"></script>
+    <script>
+        function initSponsorsPage() {
+            populatePreferredStates();
+            initSponsorContactForm();
+        }
+
+        function populatePreferredStates() {
+            const preferredState = document.getElementById('preferredState');
+            window.NaijaFest.nigerianStates.forEach(state => {
+                const option = document.createElement('option');
+                option.value = state.toLowerCase().replace(/\s+/g, '_');
+                option.textContent = state;
+                preferredState.appendChild(option);
+            });
+        }
+
+        function initSponsorContactForm() {
+            const form = document.getElementById('sponsorContactForm');
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = new FormData(form);
+                const sponsorData = {};
+                
+                for (let [key, value] of formData.entries()) {
+                    sponsorData[key] = value;
+                }
+
+                // Validate required fields
+                const requiredFields = ['companyName', 'contactName', 'contactEmail', 'contactPhone', 'sponsorshipType'];
+                const errors = window.NaijaFest.validateForm(sponsorData, requiredFields);
+                
+                if (errors.length > 0) {
+                    showNotification('Please fill in all required fields.', 'error');
+                    return;
+                }
+
+                // Save sponsor inquiry (in real app, send to server)
+                saveSponsorInquiry(sponsorData);
+                
+                // Show success message
+                showNotification('Thank you for your interest! We will contact you within 24 hours.', 'success');
+                
+                // Reset form
+                form.reset();
+            });
+        }
+
+        function saveSponsorInquiry(sponsorData) {
+            // Store sponsor inquiry in localStorage (demo purposes)
+            const inquiries = JSON.parse(localStorage.getItem('sponsor_inquiries') || '[]');
+            sponsorData.id = 'SPONSOR_' + Date.now();
+            sponsorData.submissionDate = new Date().toISOString();
+            inquiries.push(sponsorData);
+            localStorage.setItem('sponsor_inquiries', JSON.stringify(inquiries));
+            
+            console.log('Sponsor inquiry saved:', sponsorData);
+        }
+
+        // Initialize sponsors page
+        document.addEventListener('DOMContentLoaded', initSponsorsPage);
+    </script>
+</body>
+
+</html>
